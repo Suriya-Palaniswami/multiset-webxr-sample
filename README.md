@@ -44,6 +44,28 @@ npm run dev -- --host
 
 Open the printed URL in a browser that supports WebXR (e.g., Chrome for Android).
 
+## Environment variables
+
+To keep your Multiset API credentials out of the source code, they are now loaded from environment variables at build-time via Vite.
+
+1. Copy the `env.example` file to `.env.local` (or simply `.env`).  That file **is already ignored** by Git via the `*.env` pattern in `.gitignore`.
+
+```bash
+cp env.example .env.local
+```
+
+2. Fill in your real values:
+
+```
+VITE_CLIENT_ID=<your-client-id>
+VITE_CLIENT_SECRET=<your-client-secret>
+VITE_CODE=<your-map-code>
+```
+
+3. Run the dev server / build again and Vite will replace `import.meta.env.VITE_*` references in the code.
+
+**Important:** Never commit your real credentials.  Only the example file should live in version control.
+
 ## Project Structure
 
 - [`src/`](src/)
