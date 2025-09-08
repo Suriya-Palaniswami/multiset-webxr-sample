@@ -1,8 +1,8 @@
 import type { MapType } from "./interfaces";
 
 // Enter your credentials here
-export const CLIENT_ID = "YOUR_CLIENT_ID";
-export const CLIENT_SECRET = "YOUR_CLIENT_SECRET";
+export const CLIENT_ID = "16066029-f60d-4ff8-935a-3910742bc64f";
+export const CLIENT_SECRET = "43b83f26a20e34bc437d62e592e4a90e190d7abe8f14790382a6cee960191878";
 export const CURRENT_MAP_TYPE: MapType = "map";
 export const CODE = "MapCode/MapsetCode";
 
